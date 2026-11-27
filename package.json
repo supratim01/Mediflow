@@ -1,0 +1,37 @@
+{
+  "name": "mediflow",
+  "version": "1.0.0",
+  "description": "Mediflow a Clinic Operation Process Management Application, which can handle day to day transaction of a clinic.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env server.js",
+    "dev": "nodemon --env-file=.env server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/supratim01/Mediflow.git"
+  },
+  "keywords": [],
+  "author": "Supratim Santra",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/supratim01/Mediflow/issues"
+  },
+  "homepage": "https://github.com/supratim01/Mediflow#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-flash": "^0.1.1",
+    "ejs": "^5.0.2",
+    "express": "^5.3.0",
+    "express-mysql-session": "^3.0.3",
+    "express-session": "^1.19.0",
+    "express-validators": "^1.0.4",
+    "morgan": "^1.12.1",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
